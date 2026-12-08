@@ -11,3 +11,5 @@ deploy/backend.env
 proof/evidence/*.json.raw
 .vercel
 !.env.example
+*.tsbuildinfo
+apps/web/.*.mjs
