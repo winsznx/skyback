@@ -6,9 +6,20 @@
 
 import { createContext, useContext, useMemo } from "react";
 import { PrivyProvider, usePrivy } from "@privy-io/react-auth";
+import { createSolanaRpc, createSolanaRpcSubscriptions } from "@solana/kit";
 import { useSignMessage, useSignTransaction, useWallets } from "@privy-io/react-auth/solana";
 
 const APP_ID = process.env.NEXT_PUBLIC_PRIVY_APP_ID ?? "";
+const RPC = process.env.NEXT_PUBLIC_SOLANA_RPC_URL ?? "https://api.devnet.solana.com";
+
+// Privy's embedded-wallet signing window reads the cluster from these; without
+// them it fails to render when a transaction is signed.
+const SOLANA_RPCS = {
+  "solana:devnet": {
+    rpc: createSolanaRpc(RPC),
+    rpcSubscriptions: createSolanaRpcSubscriptions(RPC.replace(/^http/, "ws")),
+  },
+};
 
 export interface PrivyPayer {
   ready: boolean;
@@ -66,6 +77,7 @@ export function PrivyShell({ children }: { children: React.ReactNode }) {
         loginMethods: ["email", "google"],
         appearance: { theme: "light", accentColor: "#101114", walletChainType: "solana-only", landingHeader: "Sign in to Skyback" },
         embeddedWallets: { solana: { createOnLogin: "users-without-wallets" }, ethereum: { createOnLogin: "off" } },
+        solana: { rpcs: SOLANA_RPCS },
       }}
     >
       <Bridge>{children}</Bridge>
