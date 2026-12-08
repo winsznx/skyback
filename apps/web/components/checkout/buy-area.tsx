@@ -96,7 +96,7 @@ export function BuyArea({ campaign, offer, onDone }: { campaign: CampaignPublic;
   }
 
   const busy = s.step === "checking";
-  const funding = payer.kind === "burner" && (payer.fund.kind === "funding" || payer.fund.kind === "idle" || (insufficient && payer.fund.kind === "ready"));
+  const funding = payer.autoFunded && (payer.fund.kind === "funding" || payer.fund.kind === "idle" || (insufficient && payer.fund.kind === "ready"));
   const buttonLabel = busy ? "Checking wallet..." : funding ? "Getting test money..." : insufficient ? `Needs ${money(offer.paid)} ${currency} to pay` : `Pay ${money(offer.paid)} ${currency}`;
   const disabled = busy || funding || insufficient || blocked !== null || !payer.publicKey || payer.wrongNetwork;
 

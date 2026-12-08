@@ -38,8 +38,11 @@ export function SignIn() {
           >
             {busy ? "Verifying wallet..." : payer.publicKey ? "Sign in with this wallet" : "Connect merchant wallet"}
           </button>
-          {payer.publicKey ? <p className="t-small muted" style={{ marginTop: 10, textAlign: "center" }}>Signing as <span className="mono">{shortAddr(payer.publicKey.toBase58())}</span>{payer.kind === "burner" ? " (test wallet in this browser)" : ""}</p> : null}
+          {payer.publicKey ? <p className="t-small muted" style={{ marginTop: 10, textAlign: "center" }}>Signing as <span className="mono">{shortAddr(payer.publicKey.toBase58())}</span>{payer.kind === "burner" ? " (test wallet in this browser)" : payer.kind === "privy" ? ` (${payer.privy.email ?? "email wallet"})` : ""}</p> : null}
           {msg ? <p className="field-error" role="alert" style={{ marginTop: 12 }}>{msg}</p> : null}
+          {payer.privy.available && payer.kind !== "privy" ? (
+            <button type="button" className="btn btn-secondary btn-block" style={{ marginTop: 12 }} onClick={() => payer.privy.login()}>Continue with email or Google</button>
+          ) : null}
         </div>
       </div>
       <ol className="steps signin-steps" aria-label="What you will set up">

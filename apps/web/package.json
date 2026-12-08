@@ -14,10 +14,16 @@
     "dev-api": "node scripts/dev-api.mjs"
   },
   "dependencies": {
+    "@noble/curves": "1.9.7",
+    "@privy-io/react-auth": "3.52.2",
     "@radix-ui/react-dialog": "1.1.15",
     "@radix-ui/react-tabs": "1.1.13",
     "@radix-ui/react-tooltip": "1.2.8",
     "@skyback/core": "workspace:*",
+    "@solana-program/memo": "0.16.0",
+    "@solana-program/system": "0.16.0",
+    "@solana-program/token": "0.18.0",
+    "@solana/kit": "8.6.0",
     "@solana/wallet-adapter-base": "0.9.27",
     "@solana/wallet-adapter-react": "0.15.39",
     "@solana/web3.js": "1.98.4",
@@ -25,8 +31,7 @@
     "next": "15.5.28",
     "qrcode": "1.5.4",
     "react": "19.2.8",
-    "react-dom": "19.2.8",
-    "@noble/curves": "1.9.7"
+    "react-dom": "19.2.8"
   },
   "devDependencies": {
     "@playwright/test": "1.55.1",

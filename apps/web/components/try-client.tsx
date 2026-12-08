@@ -30,7 +30,7 @@ function TryInner({ home }: { home: HomeView }) {
   const firstDone = ok.state.step === "done";
   const busy = ok.state.step === "checking" || fail.state.step === "checking";
   const insufficient = payer.balances?.usdc !== null && payer.balances?.usdc !== undefined && payer.balances.usdc < BigInt(offer.paid);
-  const funding = payer.kind === "burner" && (payer.fund.kind === "funding" || payer.fund.kind === "idle" || (insufficient && payer.fund.kind === "ready"));
+  const funding = payer.autoFunded && (payer.fund.kind === "funding" || payer.fund.kind === "idle" || (insufficient && payer.fund.kind === "ready"));
   const salesOpen = live.state === "active";
 
   return (

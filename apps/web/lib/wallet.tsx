@@ -12,6 +12,7 @@ import { Connection, Keypair, PublicKey, Transaction, VersionedTransaction } fro
 import bs58 from "bs58";
 import { ed25519 } from "@noble/curves/ed25519";
 import { post } from "./api";
+import { PrivyShell, usePrivyPayer } from "./privy";
 
 export const DEVNET_RPC = process.env.NEXT_PUBLIC_SOLANA_RPC_URL ?? "https://api.devnet.solana.com";
 export const COLLATERAL_MINT = new PublicKey(process.env.NEXT_PUBLIC_COLLATERAL_MINT ?? "3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ");
@@ -40,7 +41,11 @@ export interface Balances {
 }
 
 export interface Payer {
-  kind: "burner" | "wallet" | "none";
+  kind: "burner" | "wallet" | "privy" | "none";
+  /** Test money arrives automatically for the browser test wallet and the email wallet. */
+  autoFunded: boolean;
+  /** Email or Google sign-in with an embedded wallet, when configured. */
+  privy: { available: boolean; email: string | null; login: () => void; logout: () => Promise<void> };
   publicKey: PublicKey | null;
   balances: Balances | null;
   fund: FundState;
@@ -102,9 +107,14 @@ function PayerProvider({ children, preferBurner }: { children: React.ReactNode; 
     if (preferBurner) setBurner(loadBurner());
   }, [preferBurner]);
 
+  const privy = usePrivyPayer();
   const usingWallet = wallet.connected && wallet.publicKey !== null;
-  const kind: Payer["kind"] = usingWallet ? "wallet" : burner ? "burner" : "none";
-  const publicKey = usingWallet ? wallet.publicKey : burner?.publicKey ?? null;
+  const privyAddress = !usingWallet && privy?.authenticated ? privy.address : null;
+  const kind: Payer["kind"] = usingWallet ? "wallet" : privyAddress ? "privy" : burner ? "burner" : "none";
+  const publicKey = useMemo(
+    () => (usingWallet ? wallet.publicKey : privyAddress ? new PublicKey(privyAddress) : burner?.publicKey ?? null),
+    [usingWallet, wallet.publicKey, privyAddress, burner],
+  );
   const pkString = publicKey?.toBase58() ?? null;
 
   const refresh = useCallback(async () => {
@@ -154,19 +164,20 @@ function PayerProvider({ children, preferBurner }: { children: React.ReactNode; 
 
   // Burner: read balances, then top up automatically when low.
   useEffect(() => {
-    if (kind !== "burner" || !burner) return;
+    if ((kind !== "burner" && kind !== "privy") || !pkString) return;
     let cancelled = false;
-    readBalances(connection, burner.publicKey).then((b) => {
+    const owner = new PublicKey(pkString);
+    readBalances(connection, owner).then((b) => {
       if (cancelled) return;
       setBalances(b);
       const low = b.usdc === null || b.usdc < MIN_USDC || b.lamports === null || b.lamports < MIN_LAMPORTS;
-      if (low) void autoFund(burner.publicKey);
+      if (low) void autoFund(owner);
       else setFund({ kind: "ready" });
     });
     return () => {
       cancelled = true;
     };
-  }, [kind, burner, connection, autoFund]);
+  }, [kind, pkString, connection, autoFund]);
 
   useEffect(() => {
     if (kind === "wallet") void refresh();
@@ -184,6 +195,12 @@ function PayerProvider({ children, preferBurner }: { children: React.ReactNode; 
       const bytes = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
       const tx = format === "v0" ? VersionedTransaction.deserialize(bytes) : Transaction.from(bytes);
       let signed: Transaction | VersionedTransaction;
+      if (kind === "privy" && privy) {
+        const out = await privy.signTransaction(bytes);
+        let s = "";
+        for (const b of out) s += String.fromCharCode(b);
+        return btoa(s);
+      }
       if (kind === "burner" && burner) {
         if (tx instanceof VersionedTransaction) tx.sign([burner]);
         else tx.partialSign(burner);
@@ -198,16 +215,17 @@ function PayerProvider({ children, preferBurner }: { children: React.ReactNode; 
       for (const b of out) s += String.fromCharCode(b);
       return btoa(s);
     },
-    [kind, burner, wallet],
+    [kind, burner, wallet, privy],
   );
 
   const signMessage = useCallback(
     async (message: Uint8Array) => {
+      if (kind === "privy" && privy) return bs58.encode(await privy.signMessage(message));
       if (kind === "burner" && burner) return bs58.encode(ed25519.sign(message, burner.secretKey.slice(0, 32)));
       if (kind === "wallet" && wallet.signMessage) return bs58.encode(await wallet.signMessage(message));
       throw new Error("NO_SIGNER");
     },
-    [kind, burner, wallet],
+    [kind, burner, wallet, privy],
   );
 
   const resetBurner = useCallback(() => {
@@ -230,17 +248,23 @@ function PayerProvider({ children, preferBurner }: { children: React.ReactNode; 
 
   const wrongNetwork = kind === "wallet" && hasDevnet(wallet.wallet?.adapter) === false;
 
-  const value: Payer = { kind, publicKey, balances, fund, wrongNetwork, sign, signMessage, refresh, fundFromSkyback, resetBurner, exportBurner };
+  const privyInfo = useMemo(
+    () => ({ available: privy !== null && privy.ready, email: privy?.authenticated ? privy.email : null, login: () => privy?.login(), logout: async () => { await privy?.logout(); } }),
+    [privy],
+  );
+  const value: Payer = { kind, autoFunded: kind === "burner" || kind === "privy", privy: privyInfo, publicKey, balances, fund, wrongNetwork, sign, signMessage, refresh, fundFromSkyback, resetBurner, exportBurner };
   return <PayerCtx.Provider value={value}>{children}</PayerCtx.Provider>;
 }
 
 export function WalletShell({ children, preferBurner = true }: { children: React.ReactNode; preferBurner?: boolean }) {
   return (
-    <ConnectionProvider endpoint={DEVNET_RPC}>
-      <WalletProvider wallets={[]} autoConnect>
-        <PayerProvider preferBurner={preferBurner}>{children}</PayerProvider>
-      </WalletProvider>
-    </ConnectionProvider>
+    <PrivyShell>
+      <ConnectionProvider endpoint={DEVNET_RPC}>
+        <WalletProvider wallets={[]} autoConnect>
+          <PayerProvider preferBurner={preferBurner}>{children}</PayerProvider>
+        </WalletProvider>
+      </ConnectionProvider>
+    </PrivyShell>
   );
 }
 

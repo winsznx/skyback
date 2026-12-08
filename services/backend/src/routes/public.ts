@@ -312,7 +312,8 @@ publicRoutes.post("/faucet", async (c) => {
     "select (select count(*) from faucet_grants where wallet = $1 and created_at > now() - interval '24 hours')::text as w, (select count(*) from faucet_grants where ip_hash = $2 and created_at > now() - interval '1 hour')::text as i",
     [wallet.toBase58(), ipHash],
   );
-  if (Number(recent?.w ?? 0) >= 1 || Number(recent?.i ?? 0) >= 3) throw new ApiFail(429, "RATE_LIMITED", "Test money already sent to this wallet today.");
+  // Requests arrive through Vercel's proxy, so many visitors can share one forwarded address; the per-wallet rule is the real limit.
+  if (Number(recent?.w ?? 0) >= 1 || Number(recent?.i ?? 0) >= 20) throw new ApiFail(429, "RATE_LIMITED", "Test money already sent to this wallet today.");
   const amount = 200n * 1_000_000n;
   const pool = keys.judgePool;
   const tx = new Transaction().add(

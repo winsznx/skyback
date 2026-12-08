@@ -20,10 +20,23 @@ export function WalletButton({ compact = false }: { compact?: boolean }) {
       <button type="button" className="btn btn-ghost btn-sm" onClick={() => setOpen(true)} aria-label="Choose wallet">
         <IconWallet size={16} />
         <span className="mono">{payer.publicKey ? shortAddr(payer.publicKey.toBase58()) : "No wallet"}</span>
-        {!compact ? <span className="muted t-small">{payer.kind === "burner" ? "Test wallet" : payer.kind === "wallet" ? wallet.wallet?.adapter.name ?? "Wallet" : ""}</span> : null}
+        {!compact ? <span className="muted t-small">{payer.kind === "burner" ? "Test wallet" : payer.kind === "privy" ? payer.privy.email ?? "Email wallet" : payer.kind === "wallet" ? wallet.wallet?.adapter.name ?? "Wallet" : ""}</span> : null}
       </button>
       <Sheet open={open} onOpenChange={setOpen} title="Wallet" kind="dialog" description="Pay from the test wallet in this browser or connect your own devnet wallet.">
         <ul className="ruled">
+          {payer.privy.available ? (
+            <li className="ruled-row" style={{ alignItems: "center" }}>
+              <div>
+                <div style={{ fontWeight: 600 }}>Email or Google</div>
+                <div className="t-small muted">{payer.kind === "privy" ? `Signed in${payer.privy.email ? ` as ${payer.privy.email}` : ""}. A Solana wallet is kept for you by Privy.` : "Sign in and get a Solana wallet. No extension needed."}</div>
+              </div>
+              {payer.kind === "privy" ? (
+                <button type="button" className="btn btn-ghost btn-sm" onClick={() => { void payer.privy.logout(); setOpen(false); }}>Sign out</button>
+              ) : (
+                <button type="button" className="btn btn-secondary btn-sm" onClick={() => { void wallet.disconnect(); payer.privy.login(); setOpen(false); }}>Continue</button>
+              )}
+            </li>
+          ) : null}
           <li className="ruled-row" style={{ alignItems: "center" }}>
             <div>
               <div style={{ fontWeight: 600 }}>Test wallet in this browser</div>
@@ -32,7 +45,7 @@ export function WalletButton({ compact = false }: { compact?: boolean }) {
             {payer.kind === "burner" ? (
               <span className="tag tag-success">In use</span>
             ) : (
-              <button type="button" className="btn btn-secondary btn-sm" onClick={() => { void wallet.disconnect(); setOpen(false); }}>Use</button>
+              <button type="button" className="btn btn-secondary btn-sm" onClick={() => { void wallet.disconnect(); if (payer.kind === "privy") void payer.privy.logout(); setOpen(false); }}>Use</button>
             )}
           </li>
           {installed.map((w) => (
