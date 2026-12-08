@@ -1,0 +1,13 @@
+internal/
+.env
+.env.*
+node_modules/
+.next/
+dist/
+target/
+.surfpool/
+deploy/backend.env
+.data/
+proof/evidence/*.json.raw
+.vercel
+!.env.example

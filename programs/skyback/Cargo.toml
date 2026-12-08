@@ -1,0 +1,25 @@
+[package]
+name = "skyback"
+version = "0.1.0"
+description = "Skyback: a sale only completes if its weather refund is covered in the same transaction"
+edition = "2021"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "skyback"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+
+[dependencies]
+anchor-lang = "=1.0.1"
+anchor-spl = { version = "=1.0.1", default-features = false, features = ["token", "associated_token"] }
+skyback-quote = { path = "../../crates/skyback-quote" }
+solana-instructions-sysvar = "=3.0.0"
+solana-sdk-ids = "=3.1.0"
+solana-sha256-hasher = "=3.1.0"

@@ -1,0 +1,18 @@
+[package]
+name = "skyback-quote"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Fixed-point quote engine for Skyback. Vendors PREDICT pm-AMM math (MIT, MattDgn) so quotes equal program output."
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+wasm = []
+
+[dependencies]
+fixed = "=1.28.0"
+
+[dev-dependencies]

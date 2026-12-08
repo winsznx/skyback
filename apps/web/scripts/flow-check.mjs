@@ -1,0 +1,31 @@
+import { chromium } from "@playwright/test";
+const OUT = "/private/tmp/claude-501/s/591882885447/scratchpad/screens";
+const b = await chromium.launch();
+for (const [w, h, tag] of [[1440, 900, "desk"], [390, 844, "phone"]]) {
+  const p = await b.newPage({ viewport: { width: w, height: h } });
+  p.on("pageerror", (e) => console.log("pageerror", e.message));
+  await p.goto("http://localhost:3100/try", { waitUntil: "networkidle" });
+  await p.waitForTimeout(1500);
+  await p.getByRole("button", { name: /^Pay 40.00/ }).first().click();
+  await p.waitForTimeout(1200);
+  await p.screenshot({ path: `${OUT}/flow-waiting.${tag}.png` });
+  await p.waitForTimeout(5200);
+  await p.screenshot({ path: `${OUT}/flow-success.${tag}.png`, fullPage: true });
+  await p.getByRole("button", { name: "Show me it fail" }).click();
+  await p.waitForTimeout(4800);
+  await p.screenshot({ path: `${OUT}/flow-sweep.${tag}.png`, fullPage: true });
+  await p.waitForTimeout(1500);
+  await p.screenshot({ path: `${OUT}/flow-both.${tag}.png`, fullPage: true });
+  await p.close();
+}
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+p.on("pageerror", (e) => console.log("pageerror", e.message));
+await p.goto("http://localhost:3100/app/new", { waitUntil: "networkidle" });
+await p.waitForTimeout(800);
+await p.getByRole("button", { name: "Continue" }).click();
+await p.getByLabel("Shop name").fill("Desert Linen");
+await p.getByLabel("Item").fill("Linen shirt");
+await p.getByRole("button", { name: "Continue" }).click();
+await p.waitForTimeout(2500);
+await p.screenshot({ path: `${OUT}/new-step3.desk.png`, fullPage: true });
+await b.close();

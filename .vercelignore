@@ -1,0 +1,14 @@
+.env
+.env.*
+internal
+target
+programs
+crates
+proof/evidence
+services
+deploy
+db
+.data
+**/node_modules
+apps/web/.next
+apps/web/scripts/dev-api.mjs

@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-06T02:36:00Z",
+  "predictBuild": {
+    "repo": "sparkfun-labs/pm-amm",
+    "commit": "d5b407b6dbb83272e7dcd5b767270d5fd64786f1",
+    "tools": "Agave 3.0.14 cargo-build-sbf, platform-tools v1.52",
+    "command": "cd anchor/programs/pm_amm && cargo-build-sbf --tools-version v1.52",
+    "sizeBytes": 1513032,
+    "sha256": "cd12a8a7ec8a5b4e4654a17464b730086a31c864d5901ae5be43d63bb0b3a457",
+    "deployedDevnetSha256FirstNBytes": "cd12a8a7ec8a5b4e4654a17464b730086a31c864d5901ae5be43d63bb0b3a457",
+    "deployedMainnetSha256FirstNBytes": "cd12a8a7ec8a5b4e4654a17464b730086a31c864d5901ae5be43d63bb0b3a457",
+    "matchesDeployed": true,
+    "note": "Deployed ProgramData bytes truncated to the built length (1,513,032) hash to the same value on devnet and mainnet. Stripping all trailing zeros instead gives 1,513,017 bytes and dab7aee1..., which is why an earlier comparison looked like a mismatch. platform-tools v1.51 (the Anchor.toml default) cannot build this lockfile (base64ct 1.8.3 needs edition 2024); PREDICT's deploy script uses v1.52."
+  }
+}

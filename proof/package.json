@@ -1,0 +1,29 @@
+{
+  "name": "@skyback/proof",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fork:run": "tsx src/run.ts --cluster mainnet-fork",
+    "fork:devnet": "tsx src/run.ts --cluster localnet",
+    "devnet:run": "tsx src/run.ts --cluster devnet",
+    "table": "tsx src/table.ts",
+    "golden": "tsx src/golden.ts",
+    "typecheck": "tsc -p .",
+    "devnet:fund": "tsx src/fund-devnet.ts"
+  },
+  "dependencies": {
+    "@skyback/core": "workspace:*",
+    "@skyback/weather": "workspace:*",
+    "@solana/web3.js": "1.98.4",
+    "@solana/spl-token": "0.4.14",
+    "@noble/hashes": "1.8.0",
+    "@noble/curves": "1.9.7",
+    "bs58": "6.0.0"
+  },
+  "devDependencies": {
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "@types/node": "22.19.1"
+  }
+}

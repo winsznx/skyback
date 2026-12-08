@@ -1,0 +1,28 @@
+{
+  "name": "@skyback/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node --import tsx src/index.ts",
+    "migrate": "tsx src/migrate.ts",
+    "typecheck": "tsc -p .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@skyback/core": "workspace:*",
+    "@skyback/weather": "workspace:*",
+    "@hono/node-server": "1.19.6",
+    "hono": "4.10.6",
+    "pg": "8.16.3",
+    "zod": "3.25.76",
+    "@solana/web3.js": "1.98.4",
+    "@solana/spl-token": "0.4.14",
+    "@noble/curves": "1.9.7",
+    "@noble/hashes": "1.8.0",
+    "bs58": "6.0.0",
+    "tsx": "4.20.6"
+  },
+  "devDependencies": { "typescript": "5.9.3", "vitest": "3.2.4", "@types/node": "22.19.1", "@types/pg": "8.15.6" }
+}

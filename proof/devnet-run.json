@@ -1,0 +1,518 @@
+{
+  "cluster": "devnet",
+  "label": "devnet",
+  "startedAt": "2026-12-07T23:45:58.360Z",
+  "rpc": "devnet",
+  "programs": {
+    "skyback": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+    "pmAmm": "GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y"
+  },
+  "collateralMint": "3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ",
+  "steps": [
+    {
+      "name": "Main: init_campaign",
+      "signature": "25UvHb17nDeznPSdBkxMzTnVdW3M3AQKnHnnz8BoX8DuA5YSRNam1jgqR3a4yZ4rXMYZxyp64hS5G8pcw3ih8bj8",
+      "ok": true,
+      "error": null,
+      "slot": 530631941,
+      "computeUnits": 29259,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+          "units": 4338
+        },
+        {
+          "index": 1,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 24921
+        }
+      ],
+      "sizeBytes": 616,
+      "instructions": 2,
+      "signatures": 1,
+      "fee": 5000
+    },
+    {
+      "name": "Main: create_market + deposit_liquidity",
+      "signature": "3tzRarLa1SsKvfbrY2U41FjsMUwryyZ6uxdbpDg3Pk4Hsjb2BiUCrWkm3rzbumDwtsYVvk49QjUZAtZ54KtRbSDV",
+      "ok": true,
+      "error": null,
+      "slot": 530631955,
+      "computeUnits": 973358,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 1,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 261110
+        },
+        {
+          "index": 2,
+          "program": "GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y",
+          "units": 712098
+        }
+      ],
+      "sizeBytes": 1093,
+      "instructions": 3,
+      "signatures": 2,
+      "fee": 10000
+    },
+    {
+      "name": "Main: fund_treasury + activate",
+      "signature": "5wVtY41zAxVrtE1fg6uXFPgcBn6w5CkyTWw5BG5zeXeKSf6PFKcEbbqXiUY89GmSY4sEBuUM1HZLoeZHQFSFbheu",
+      "ok": true,
+      "error": null,
+      "slot": 530631964,
+      "computeUnits": 536162,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 1,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 10381
+        },
+        {
+          "index": 2,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 525631
+        }
+      ],
+      "sizeBytes": 534,
+      "instructions": 3,
+      "signatures": 2,
+      "fee": 10000
+    },
+    {
+      "name": "Main: checkout (covered)",
+      "signature": "RupLDCPm8o92bV57DpjyySYypY4RiDZguCL1jSzGZt9n2GXbqFdoJay4cmzkPMMngwssHBnyobgCmpaMGo2EAhS",
+      "ok": true,
+      "error": null,
+      "slot": 530631992,
+      "computeUnits": 671978,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 1,
+          "program": "Ed25519SigVerify111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 2,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 671828
+        }
+      ],
+      "sizeBytes": 1064,
+      "instructions": 3,
+      "signatures": 1,
+      "fee": 10000
+    },
+    {
+      "name": "Main: ordinary_return (half)",
+      "signature": "2tWyBzVaYp9maxHsWjNxWLERn7uLmJBXEuhwVUnN6BwF7MPdnLmd7yMvYefeykrdhq4wm8BLBTNrt5YQrQoqh3Lv",
+      "ok": true,
+      "error": null,
+      "slot": 530632009,
+      "computeUnits": 27363,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 27363
+        }
+      ],
+      "sizeBytes": 474,
+      "instructions": 1,
+      "signatures": 1,
+      "fee": 5000
+    },
+    {
+      "name": "Main: ordinary_return replay (same nonce, must fail)",
+      "signature": "5fAxZoHhcm7754fLL9n5cZVa1XJy9L9u8Jy9PdMuipVeCeZdeDQrEKRBSbQzFx7HsoadR9x22AaDdyBfDddNujPv",
+      "ok": false,
+      "error": "{\"InstructionError\":[0,{\"Custom\":0}]}",
+      "slot": 530632022,
+      "computeUnits": 10669,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 10669
+        }
+      ],
+      "sizeBytes": 474,
+      "instructions": 1,
+      "signatures": 1,
+      "fee": 5000
+    },
+    {
+      "name": "Main: checkout (shortfall 0, no swap)",
+      "signature": "28k7SLwBnuGVMTyEgGKHjX1JA4LzY2W5VPM9PZrZsCGK2Vnjn2iNBkUEET56nRxf7QCpanUszgTiFf13E7Y8qHeW",
+      "ok": true,
+      "error": null,
+      "slot": 530632044,
+      "computeUnits": 29691,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 1,
+          "program": "Ed25519SigVerify111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 2,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 29541
+        }
+      ],
+      "sizeBytes": 1064,
+      "instructions": 3,
+      "signatures": 1,
+      "fee": 10000
+    },
+    {
+      "name": "Main: replay same order (must fail)",
+      "signature": "xxV945dBVkDztJivX8JnqzhwbrS6gDYNrK3rZp58eMR2we8aDwJXtbM9vbKPwDrXLCenX64RsY9uHfsJKMHHbw8",
+      "ok": false,
+      "error": "AlreadyPaid",
+      "slot": 530632060,
+      "computeUnits": 19010,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 1,
+          "program": "Ed25519SigVerify111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 2,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 18860
+        }
+      ],
+      "sizeBytes": 1064,
+      "instructions": 3,
+      "signatures": 1,
+      "fee": 10000
+    },
+    {
+      "name": "Main: checkout (covered, second)",
+      "signature": "3hoafMfYERojheLMKDhyiCQyVAZhoRkJMUcMpD6gi5YPgGNDjSS7dAXL5yfkSYDqBs8q8Hn3ey3m2HN8ock3XgR",
+      "ok": true,
+      "error": null,
+      "slot": 530632080,
+      "computeUnits": 671226,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 1,
+          "program": "Ed25519SigVerify111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 2,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 671076
+        }
+      ],
+      "sizeBytes": 1064,
+      "instructions": 3,
+      "signatures": 1,
+      "fee": 10000
+    },
+    {
+      "name": "Main: checkout_standard (no promise)",
+      "signature": "3xDaPD5JZj8YwaqH7oBoi9FA3WoerdKamMPgkLpRQ4yVAB6NrvYvkDZu7a5Bd9sbkhhaeNB5cEKsQDxADUYUjibr",
+      "ok": true,
+      "error": null,
+      "slot": 530632093,
+      "computeUnits": 21134,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "Ed25519SigVerify111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 1,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 21134
+        }
+      ],
+      "sizeBytes": 670,
+      "instructions": 2,
+      "signatures": 1,
+      "fee": 10000
+    },
+    {
+      "name": "Main: tampered eligible amount (must fail)",
+      "signature": "2gwfk8yrC9ba5e3utgWcNewkUmFyzUUnty2NzTqvmSVJ1Dz5wLsQ1Uzi7FSVGBC8SfJusb6x78Yn8UV6vdRCpwuZ",
+      "ok": false,
+      "error": "IntentInvalid",
+      "slot": 530632112,
+      "computeUnits": 20052,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 1,
+          "program": "Ed25519SigVerify111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 2,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 19902
+        }
+      ],
+      "sizeBytes": 1064,
+      "instructions": 3,
+      "signatures": 1,
+      "fee": 10000
+    },
+    {
+      "name": "Rollback: init_campaign",
+      "signature": "VTUUP9cgAk4VN5dpKY6RMfTcn4fRqDoWu5e9XXsdHT6gvT1BEqCb2LTN9aRqKVfoChMVwubTeKV3gnz51mNJMMy",
+      "ok": true,
+      "error": null,
+      "slot": 530632120,
+      "computeUnits": 39759,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+          "units": 10338
+        },
+        {
+          "index": 1,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 29421
+        }
+      ],
+      "sizeBytes": 616,
+      "instructions": 2,
+      "signatures": 1,
+      "fee": 5000
+    },
+    {
+      "name": "Rollback: create_market + deposit_liquidity",
+      "signature": "64qCwuoYKJ8s96geDcyCT53usUtNHdaKdnvwCQhUfVd5Y9RtszhRaRE3LdKeoAa9VCpMvtjEfEVxZCPpsaUsBdPf",
+      "ok": true,
+      "error": null,
+      "slot": 530632130,
+      "computeUnits": 944662,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 1,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 237110
+        },
+        {
+          "index": 2,
+          "program": "GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y",
+          "units": 707402
+        }
+      ],
+      "sizeBytes": 1093,
+      "instructions": 3,
+      "signatures": 2,
+      "fee": 10000
+    },
+    {
+      "name": "Rollback: fund_treasury + activate",
+      "signature": "4Akf4uj1gZHfrjWfvd21ZfxjzQNumJGpNTXMDWvGLimd7SKqsTPEm8bhzytujTRDGq2or74bM9Qq1JzH8xHuN9zt",
+      "ok": true,
+      "error": null,
+      "slot": 530632140,
+      "computeUnits": 540630,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 1,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 10381
+        },
+        {
+          "index": 2,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 530099
+        }
+      ],
+      "sizeBytes": 534,
+      "instructions": 3,
+      "signatures": 2,
+      "fee": 10000
+    },
+    {
+      "name": "Rollback: checkout on a pool too small (forced failure)",
+      "signature": "2ivUiv8WyWr5fctEkoDRxEYscj9hVuyioswPZ4b9k9Ptn84mAFLMv3oyVW4THjZnAwB4PDXV6eDUnywec1eh2z8m",
+      "ok": false,
+      "error": "CoverNotAvailable",
+      "slot": 530632167,
+      "computeUnits": 22367,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 1,
+          "program": "Ed25519SigVerify111111111111111111111111111",
+          "units": null
+        },
+        {
+          "index": 2,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 22217
+        }
+      ],
+      "sizeBytes": 1064,
+      "instructions": 3,
+      "signatures": 1,
+      "fee": 10000
+    },
+    {
+      "name": "Main: resolve before end (must fail)",
+      "signature": "4kM2w59YNKWG33Fi5TQUG7bHxU1jWf6SHHFrZ3oQh1CDmZA58F6k2Y9ScPfap1NRbpENmSy4wwy5Jbqfird7fCgJ",
+      "ok": false,
+      "error": "TooEarly",
+      "slot": 530632180,
+      "computeUnits": 9900,
+      "perInstruction": [
+        {
+          "index": 0,
+          "program": "EdTWA5e7CWoNJ7ZnrVeQJUjgbZTJZ9Z1DVynZEJGP1dW",
+          "units": 9900
+        }
+      ],
+      "sizeBytes": 343,
+      "instructions": 1,
+      "signatures": 1,
+      "fee": 5000
+    }
+  ],
+  "customer": "3ag1tjm6hmk8x9fYTZxtjNGms9ixNYXiMJVNbFAm3QaK",
+  "internalWallets": [
+    "G9ai3C8njGKSwiBwHici4PBLsqCsgxFYfkJ3pwokoy36",
+    "BYxWEAPG16XG7qekesLbx4JP7pMuStXR7LrToAonmHt9",
+    "jKVD27CcH7xUefYGfQjgnYYqLJtZ15wybDcwtPJTKkd",
+    "EcQLPR9bigHYwyUHHkQPwa7754GumsvPA3CiXxJLLcb",
+    "3EtCuQwZMd25TSs36QaQDwVWggNMaKpwugEm4r6TrC8R",
+    "3ag1tjm6hmk8x9fYTZxtjNGms9ixNYXiMJVNbFAm3QaK"
+  ],
+  "mainCampaign": {
+    "campaign": "C1PsF8dGnAZR96GRW8d6TKnP4fja9tHMo16chkoGUqgw",
+    "market": "6vR4yPw3jAE5i8vGUexJDkhmEzCMZJXpdPTD5Be4FF44",
+    "authority": "62MpHc9orRNpRQVLXKqhthPkLGdbocTV5cTu6dJyHxoN",
+    "marketAuthorityOnChain": "62MpHc9orRNpRQVLXKqhthPkLGdbocTV5cTu6dJyHxoN",
+    "openedPriceMicros": "200000",
+    "termsHash": "9d0b7d03741aa45c6158b12507f9bdc4919491b75d3ea7d491fc5db34a5debcd"
+  },
+  "checkout": {
+    "signature": "RupLDCPm8o92bV57DpjyySYypY4RiDZguCL1jSzGZt9n2GXbqFdoJay4cmzkPMMngwssHBnyobgCmpaMGo2EAhS",
+    "before": {
+      "customer": "200000000",
+      "shop": "200000000",
+      "cover": "0",
+      "receipts": "0"
+    },
+    "after": {
+      "customer": "160000000",
+      "shop": "240000000",
+      "cover": "40001221",
+      "receipts": "1"
+    },
+    "shortfall": "40000000",
+    "quotedInput": "8383749",
+    "quotedCost": "8299912",
+    "actualSpend": "8299912",
+    "sharesAdded": "40001221",
+    "receipt": "AwDzviKResHNq6w31rRFoG44UfFNTKR1JUsEfXDU8aDt"
+  },
+  "zeroShortfall": {
+    "signature": "28k7SLwBnuGVMTyEgGKHjX1JA4LzY2W5VPM9PZrZsCGK2Vnjn2iNBkUEET56nRxf7QCpanUszgTiFf13E7Y8qHeW",
+    "shortfall": "0",
+    "before": {
+      "customer": "180000000",
+      "shop": "220000000",
+      "cover": "40001221",
+      "receipts": "1"
+    },
+    "after": {
+      "customer": "160000000",
+      "shop": "240000000",
+      "cover": "40001221",
+      "receipts": "2"
+    }
+  },
+  "replay": {
+    "signature": "xxV945dBVkDztJivX8JnqzhwbrS6gDYNrK3rZp58eMR2we8aDwJXtbM9vbKPwDrXLCenX64RsY9uHfsJKMHHbw8",
+    "error": "AlreadyPaid"
+  },
+  "standard": {
+    "signature": "3xDaPD5JZj8YwaqH7oBoi9FA3WoerdKamMPgkLpRQ4yVAB6NrvYvkDZu7a5Bd9sbkhhaeNB5cEKsQDxADUYUjibr"
+  },
+  "tampered": {
+    "signature": "2gwfk8yrC9ba5e3utgWcNewkUmFyzUUnty2NzTqvmSVJ1Dz5wLsQ1Uzi7FSVGBC8SfJusb6x78Yn8UV6vdRCpwuZ",
+    "error": "IntentInvalid"
+  },
+  "rollback": {
+    "signature": "2ivUiv8WyWr5fctEkoDRxEYscj9hVuyioswPZ4b9k9Ptn84mAFLMv3oyVW4THjZnAwB4PDXV6eDUnywec1eh2z8m",
+    "error": "CoverNotAvailable",
+    "before": {
+      "customer": "120000000",
+      "shop": "0",
+      "cover": "0",
+      "receipts": "0"
+    },
+    "after": {
+      "customer": "120000000",
+      "shop": "0",
+      "cover": "0",
+      "receipts": "0"
+    },
+    "quotedCost": "35364730",
+    "unchanged": true,
+    "campaign": "G4PkRQmvCUzn7pz4USfAzqwC6ACRQXqqeG577E8EDrW4"
+  },
+  "finishedAt": "2026-12-07T23:47:06.671Z",
+  "note": "Devnet run stops after the checkout phase; the keeper resolves live campaigns after their real NWS window."
+}

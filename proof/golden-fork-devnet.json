@@ -1,0 +1,1773 @@
+{
+  "summary": {
+    "cluster": "fork of devnet",
+    "samples": 220,
+    "compared": 120,
+    "exact": 120,
+    "maxAbsDiff": "0",
+    "notCompared": 100,
+    "ranAt": "2026-12-06T01:49:38.758Z"
+  },
+  "results": [
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796557082",
+      "amountIn": "187487689",
+      "predicted": "375134563",
+      "actual": "375134563",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796557877",
+      "amountIn": "232750940",
+      "predicted": "725727278",
+      "actual": "725727278",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796558523",
+      "amountIn": "249765333",
+      "predicted": "669312566",
+      "actual": "669312566",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796558745",
+      "amountIn": "102192573",
+      "predicted": "192824671",
+      "actual": "192824671",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796559301",
+      "amountIn": "256885969",
+      "predicted": "329399491",
+      "actual": "329399491",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796560118",
+      "amountIn": "8629049",
+      "predicted": "9367490",
+      "actual": "9367490",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796560405",
+      "amountIn": "111118081",
+      "predicted": "280998615",
+      "actual": "280998615",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796560454",
+      "amountIn": "286593483",
+      "predicted": "835927899",
+      "actual": "835927899",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796561080",
+      "amountIn": "149553791",
+      "predicted": "407508418",
+      "actual": "407508418",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796561396",
+      "amountIn": "373196311",
+      "predicted": "646870873",
+      "actual": "646870873",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796561604",
+      "amountIn": "38633669",
+      "predicted": "50330772",
+      "actual": "50330772",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796562148",
+      "amountIn": "91851172",
+      "predicted": "97286238",
+      "actual": "97286238",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796562800",
+      "amountIn": "103013884",
+      "predicted": "268331505",
+      "actual": "268331505",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796563335",
+      "amountIn": "244719230",
+      "predicted": "745460851",
+      "actual": "745460851",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796564158",
+      "amountIn": "95745291",
+      "predicted": "263322846",
+      "actual": "263322846",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796564270",
+      "amountIn": "328451336",
+      "predicted": "575604961",
+      "actual": "575604961",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796565031",
+      "amountIn": "338480606",
+      "predicted": "431285387",
+      "actual": "431285387",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796565737",
+      "amountIn": "296789771",
+      "predicted": "303489800",
+      "actual": "303489800",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796565993",
+      "amountIn": "332530026",
+      "predicted": "515510160",
+      "actual": "515510160",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796566784",
+      "amountIn": "273802020",
+      "predicted": "801251969",
+      "actual": "801251969",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796566927",
+      "amountIn": "127304782",
+      "predicted": "347990143",
+      "actual": "347990143",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796567111",
+      "amountIn": "358038305",
+      "predicted": "621200087",
+      "actual": "621200087",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796567716",
+      "amountIn": "163985643",
+      "predicted": "211548251",
+      "actual": "211548251",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796568516",
+      "amountIn": "107500445",
+      "predicted": "113332288",
+      "actual": "113332288",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796568955",
+      "amountIn": "140150717",
+      "predicted": "310840613",
+      "actual": "310840613",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796569751",
+      "amountIn": "233437019",
+      "predicted": "713300775",
+      "actual": "713300775",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796570307",
+      "amountIn": "292895675",
+      "predicted": "776799778",
+      "actual": "776799778",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796570866",
+      "amountIn": "192016571",
+      "predicted": "350045553",
+      "actual": "350045553",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796571008",
+      "amountIn": "324089460",
+      "predicted": "413031856",
+      "actual": "413031856",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796571549",
+      "amountIn": "215788548",
+      "predicted": "222721211",
+      "actual": "222721211",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796571826",
+      "amountIn": "137713359",
+      "predicted": "305482607",
+      "actual": "305482607",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796572140",
+      "amountIn": "272427921",
+      "predicted": "790599009",
+      "actual": "790599009",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796572985",
+      "amountIn": "143539048",
+      "predicted": "390831354",
+      "actual": "390831354",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796573155",
+      "amountIn": "399022653",
+      "predicted": "681752297",
+      "actual": "681752297",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796573407",
+      "amountIn": "226697211",
+      "predicted": "290915076",
+      "actual": "290915076",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796573985",
+      "amountIn": "168729414",
+      "predicted": "175442627",
+      "actual": "175442627",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796574526",
+      "amountIn": "298204585",
+      "predicted": "472212407",
+      "actual": "472212407",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796575078",
+      "amountIn": "141181385",
+      "predicted": "489937130",
+      "actual": "489937130",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796575163",
+      "amountIn": "68256873",
+      "predicted": "188514806",
+      "actual": "188514806",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796575482",
+      "amountIn": "285951267",
+      "predicted": "504444808",
+      "actual": "504444808",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796576213",
+      "amountIn": "22609634",
+      "predicted": "29486976",
+      "actual": "29486976",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796576665",
+      "amountIn": "397945615",
+      "predicted": "402467423",
+      "actual": "402467423",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796577043",
+      "amountIn": "144482698",
+      "predicted": "308764523",
+      "actual": "308764523",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796577676",
+      "amountIn": "37666033",
+      "predicted": "163450394",
+      "actual": "163450394",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796577847",
+      "amountIn": "238709720",
+      "predicted": "637824594",
+      "actual": "637824594",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796578459",
+      "amountIn": "299097659",
+      "predicted": "524527443",
+      "actual": "524527443",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796579189",
+      "amountIn": "233512779",
+      "predicted": "299305341",
+      "actual": "299305341",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796579658",
+      "amountIn": "16657402",
+      "predicted": "18021108",
+      "actual": "18021108",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796579696",
+      "amountIn": "361567014",
+      "predicted": "528877860",
+      "actual": "528877860",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796580366",
+      "amountIn": "25962408",
+      "predicted": "116442454",
+      "actual": "116442454",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796580761",
+      "amountIn": "309272508",
+      "predicted": "814931558",
+      "actual": "814931558",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796581316",
+      "amountIn": "352136825",
+      "predicted": "606358166",
+      "actual": "606358166",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796581857",
+      "amountIn": "368718130",
+      "predicted": "467526825",
+      "actual": "467526825",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796582557",
+      "amountIn": "219818434",
+      "predicted": "226211215",
+      "actual": "226211215",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796583401",
+      "amountIn": "119871864",
+      "predicted": "273765927",
+      "actual": "273765927",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796584232",
+      "amountIn": "351885142",
+      "predicted": "914201160",
+      "actual": "914201160",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796584650",
+      "amountIn": "319551482",
+      "predicted": "839099799",
+      "actual": "839099799",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796584803",
+      "amountIn": "51336466",
+      "predicted": "98337239",
+      "actual": "98337239",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796584901",
+      "amountIn": "211408886",
+      "predicted": "271261741",
+      "actual": "271261741",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796585174",
+      "amountIn": "21358624",
+      "predicted": "23060083",
+      "actual": "23060083",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796585614",
+      "amountIn": "218874453",
+      "predicted": "379910212",
+      "actual": "379910212",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796586425",
+      "amountIn": "371460225",
+      "predicted": "941901330",
+      "actual": "941901330",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796586480",
+      "amountIn": "133473903",
+      "predicted": "363241601",
+      "actual": "363241601",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796586884",
+      "amountIn": "355927756",
+      "predicted": "609538117",
+      "actual": "609538117",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796587546",
+      "amountIn": "118251247",
+      "predicted": "152887837",
+      "actual": "152887837",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796587833",
+      "amountIn": "269065411",
+      "predicted": "274729667",
+      "actual": "274729667",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796588465",
+      "amountIn": "369959734",
+      "predicted": "526518769",
+      "actual": "526518769",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796588779",
+      "amountIn": "268345407",
+      "predicted": "754617461",
+      "actual": "754617461",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796589617",
+      "amountIn": "398646195",
+      "predicted": "1029036426",
+      "actual": "1029036426",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796589797",
+      "amountIn": "187957366",
+      "predicted": "340141328",
+      "actual": "340141328",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796590264",
+      "amountIn": "255969062",
+      "predicted": "326973087",
+      "actual": "326973087",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796590788",
+      "amountIn": "146689336",
+      "predicted": "152629287",
+      "actual": "152629287",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796591295",
+      "amountIn": "182274278",
+      "predicted": "335490065",
+      "actual": "335490065",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796591554",
+      "amountIn": "138127439",
+      "predicted": "468060109",
+      "actual": "468060109",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796591971",
+      "amountIn": "303270000",
+      "predicted": "796174972",
+      "actual": "796174972",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796592752",
+      "amountIn": "223114043",
+      "predicted": "397796194",
+      "actual": "397796194",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796592762",
+      "amountIn": "317756521",
+      "predicted": "403632780",
+      "actual": "403632780",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796593085",
+      "amountIn": "31920896",
+      "predicted": "34305213",
+      "actual": "34305213",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796593108",
+      "amountIn": "340452516",
+      "predicted": "491643057",
+      "actual": "491643057",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796593225",
+      "amountIn": "258012358",
+      "predicted": "726467627",
+      "actual": "726467627",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796593228",
+      "amountIn": "209154753",
+      "predicted": "559321693",
+      "actual": "559321693",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796593630",
+      "amountIn": "168732670",
+      "predicted": "306970314",
+      "actual": "306970314",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796594032",
+      "amountIn": "180702371",
+      "predicted": "232194236",
+      "actual": "232194236",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796594831",
+      "amountIn": "53569064",
+      "predicted": "57110952",
+      "actual": "57110952",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796595056",
+      "amountIn": "396363238",
+      "predicted": "543943736",
+      "actual": "543943736",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796595907",
+      "amountIn": "205253004",
+      "predicted": "616436156",
+      "actual": "616436156",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796596492",
+      "amountIn": "369765650",
+      "predicted": "955781397",
+      "actual": "955781397",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796596727",
+      "amountIn": "216454319",
+      "predicted": "385816321",
+      "actual": "385816321",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796597399",
+      "amountIn": "107288313",
+      "predicted": "138737638",
+      "actual": "138737638",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796598140",
+      "amountIn": "256610928",
+      "predicted": "261699688",
+      "actual": "261699688",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796598688",
+      "amountIn": "392344520",
+      "predicted": "535126486",
+      "actual": "535126486",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796599103",
+      "amountIn": "133158912",
+      "predicted": "447997219",
+      "actual": "447997219",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796599290",
+      "amountIn": "55923999",
+      "predicted": "154486681",
+      "actual": "154486681",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796599717",
+      "amountIn": "70176668",
+      "predicted": "132844017",
+      "actual": "132844017",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796599975",
+      "amountIn": "76430668",
+      "predicted": "99108423",
+      "actual": "99108423",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796600178",
+      "amountIn": "291828197",
+      "predicted": "296258303",
+      "actual": "296258303",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796600772",
+      "amountIn": "17832373",
+      "predicted": "89292554",
+      "actual": "89292554",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796600864",
+      "amountIn": "359936997",
+      "predicted": "884532767",
+      "actual": "884532767",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796601425",
+      "amountIn": "42970243",
+      "predicted": "119044976",
+      "actual": "119044976",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796601958",
+      "amountIn": "262341981",
+      "predicted": "457619816",
+      "actual": "457619816",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796602263",
+      "amountIn": "105623088",
+      "predicted": "136542970",
+      "actual": "136542970",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796602799",
+      "amountIn": "358745822",
+      "predicted": "361793858",
+      "actual": "361793858",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796602988",
+      "amountIn": "370796115",
+      "predicted": "508014704",
+      "actual": "508014704",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796603696",
+      "amountIn": "64808228",
+      "predicted": "252823584",
+      "actual": "252823584",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796603758",
+      "amountIn": "176994097",
+      "predicted": "474743366",
+      "actual": "474743366",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796604468",
+      "amountIn": "145556734",
+      "predicted": "265647405",
+      "actual": "265647405",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796605138",
+      "amountIn": "45289063",
+      "predicted": "58894307",
+      "actual": "58894307",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796605181",
+      "amountIn": "301085986",
+      "predicted": "304930066",
+      "actual": "304930066",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796605710",
+      "amountIn": "302319363",
+      "predicted": "436922689",
+      "actual": "436922689",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796606354",
+      "amountIn": "56687847",
+      "predicted": "225294074",
+      "actual": "225294074",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796607030",
+      "amountIn": "362053108",
+      "predicted": "930226920",
+      "actual": "930226920",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796607732",
+      "amountIn": "328825897",
+      "predicted": "556291284",
+      "actual": "556291284",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796608027",
+      "amountIn": "206328536",
+      "predicted": "263847125",
+      "actual": "263847125",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796608132",
+      "amountIn": "101109782",
+      "predicted": "105871530",
+      "actual": "105871530",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796608539",
+      "amountIn": "111691258",
+      "predicted": "237971666",
+      "actual": "237971666",
+      "diff": "0"
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796609022",
+      "amountIn": "45036544",
+      "predicted": "184765126",
+      "actual": "184765126",
+      "diff": "0"
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796609620",
+      "amountIn": "317145555",
+      "predicted": "821150190",
+      "actual": "821150190",
+      "diff": "0"
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796610270",
+      "amountIn": "98349007",
+      "predicted": "182844151",
+      "actual": "182844151",
+      "diff": "0"
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796610372",
+      "amountIn": "387090006",
+      "predicted": "486191582",
+      "actual": "486191582",
+      "diff": "0"
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796610394",
+      "amountIn": "311021146",
+      "predicted": "314194596",
+      "actual": "314194596",
+      "diff": "0"
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796610524",
+      "amountIn": "389458373",
+      "predicted": "515162222",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796611297",
+      "amountIn": "273929294",
+      "predicted": "712697824",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796612055",
+      "amountIn": "177212296",
+      "predicted": "473480032",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796612244",
+      "amountIn": "19713890",
+      "predicted": "38195534",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796612260",
+      "amountIn": "302767837",
+      "predicted": "383052608",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796612833",
+      "amountIn": "227373358",
+      "predicted": "231646473",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796613493",
+      "amountIn": "214939252",
+      "predicted": "339023790",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796613880",
+      "amountIn": "336344367",
+      "predicted": "805218981",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796614405",
+      "amountIn": "117553",
+      "predicted": "328827",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796614535",
+      "amountIn": "162154256",
+      "predicted": "291373425",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796614745",
+      "amountIn": "282000679",
+      "predicted": "357196697",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796615085",
+      "amountIn": "316551260",
+      "predicted": "319134078",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796615260",
+      "amountIn": "265337480",
+      "predicted": "385939175",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796616074",
+      "amountIn": "303665232",
+      "predicted": "746443520",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796616579",
+      "amountIn": "53982993",
+      "predicted": "148793461",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796617265",
+      "amountIn": "331109103",
+      "predicted": "551826073",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796618069",
+      "amountIn": "343050616",
+      "predicted": "431230827",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796618476",
+      "amountIn": "53166888",
+      "predicted": "56400948",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796618677",
+      "amountIn": "303114883",
+      "predicted": "417315230",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796618942",
+      "amountIn": "104264105",
+      "predicted": "352546216",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796619084",
+      "amountIn": "293501653",
+      "predicted": "757574166",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796619609",
+      "amountIn": "291653803",
+      "predicted": "491710418",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796619634",
+      "amountIn": "307907650",
+      "predicted": "388173379",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796620068",
+      "amountIn": "175707423",
+      "predicted": "179934428",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796620163",
+      "amountIn": "52943337",
+      "predicted": "149302113",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796620284",
+      "amountIn": "222261739",
+      "predicted": "596288718",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796620842",
+      "amountIn": "221195964",
+      "predicted": "580747481",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796621314",
+      "amountIn": "261166508",
+      "predicted": "444688953",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796622031",
+      "amountIn": "137983568",
+      "predicted": "177168801",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796622847",
+      "amountIn": "160383787",
+      "predicted": "164501097",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796623681",
+      "amountIn": "150699230",
+      "predicted": "257856798",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796623791",
+      "amountIn": "51230590",
+      "predicted": "199095567",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796624542",
+      "amountIn": "316999967",
+      "predicted": "807843202",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796624642",
+      "amountIn": "73909375",
+      "predicted": "137961438",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796624858",
+      "amountIn": "324432937",
+      "predicted": "407110826",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796625378",
+      "amountIn": "37486280",
+      "predicted": "39959170",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796625707",
+      "amountIn": "89082928",
+      "predicted": "188752099",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796626178",
+      "amountIn": "357096019",
+      "predicted": "782014372",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796627010",
+      "amountIn": "293621428",
+      "predicted": "750285885",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796627812",
+      "amountIn": "286021020",
+      "predicted": "475241001",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796628367",
+      "amountIn": "329849563",
+      "predicted": "412652852",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796628469",
+      "amountIn": "117440390",
+      "predicted": "121291917",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796629004",
+      "amountIn": "252067920",
+      "predicted": "348089658",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796629285",
+      "amountIn": "395204879",
+      "predicted": "815067764",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796629399",
+      "amountIn": "133558440",
+      "predicted": "357073013",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796629749",
+      "amountIn": "387810218",
+      "predicted": "614001289",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796629903",
+      "amountIn": "24719277",
+      "predicted": "32179063",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796630415",
+      "amountIn": "96038227",
+      "predicted": "99703074",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796630921",
+      "amountIn": "354221786",
+      "predicted": "444229285",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796631594",
+      "amountIn": "65953588",
+      "predicted": "235946937",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796632365",
+      "amountIn": "368050436",
+      "predicted": "911329973",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796632372",
+      "amountIn": "74000346",
+      "predicted": "137096273",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796632819",
+      "amountIn": "287198308",
+      "predicted": "359873640",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796633124",
+      "amountIn": "177722339",
+      "predicted": "180529032",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796633441",
+      "amountIn": "251943231",
+      "predicted": "338497818",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796634128",
+      "amountIn": "34725686",
+      "predicted": "139165901",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796634795",
+      "amountIn": "193373854",
+      "predicted": "503220404",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796635615",
+      "amountIn": "360839625",
+      "predicted": "565339944",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796635902",
+      "amountIn": "92193579",
+      "predicted": "118594504",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796636074",
+      "amountIn": "213763688",
+      "predicted": "215521777",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796636374",
+      "amountIn": "41381203",
+      "predicted": "112268164",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796636960",
+      "amountIn": "359889998",
+      "predicted": "716568117",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796637246",
+      "amountIn": "123781917",
+      "predicted": "329148570",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796637297",
+      "amountIn": "98168729",
+      "predicted": "177303748",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796637483",
+      "amountIn": "307898606",
+      "predicted": "382788154",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796638069",
+      "amountIn": "354001259",
+      "predicted": "352659054",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796638808",
+      "amountIn": "341482016",
+      "predicted": "413272561",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796639504",
+      "amountIn": "200026635",
+      "predicted": "480052001",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796640033",
+      "amountIn": "379777426",
+      "predicted": "913284299",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796640758",
+      "amountIn": "337846944",
+      "predicted": "520857539",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796641039",
+      "amountIn": "46977546",
+      "predicted": "60797585",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796641371",
+      "amountIn": "96150791",
+      "predicted": "98800473",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796641764",
+      "amountIn": "147750331",
+      "predicted": "215212142",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796642476",
+      "amountIn": "14421824",
+      "predicted": "62638622",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796642918",
+      "amountIn": "106385173",
+      "predicted": "282077073",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796643265",
+      "amountIn": "236580308",
+      "predicted": "379218107",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796643807",
+      "amountIn": "164804332",
+      "predicted": "207842133",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796644312",
+      "amountIn": "264097037",
+      "predicted": "263273619",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796644659",
+      "amountIn": "137641504",
+      "predicted": "196295808",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796644799",
+      "amountIn": "21405098",
+      "predicted": "87064617",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796644813",
+      "amountIn": "320926653",
+      "predicted": "767387816",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796645718",
+      "amountIn": "215217670",
+      "predicted": "343060193",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796645994",
+      "amountIn": "161471633",
+      "predicted": "202937650",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796646641",
+      "amountIn": "6070699",
+      "predicted": "6560774",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796646983",
+      "amountIn": "26083012",
+      "predicted": "70547674",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796647166",
+      "amountIn": "131549378",
+      "predicted": "319839830",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796647726",
+      "amountIn": "275319502",
+      "predicted": "654709070",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796648119",
+      "amountIn": "330223514",
+      "predicted": "475285670",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796648517",
+      "amountIn": "52551726",
+      "predicted": "67552767",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796649428",
+      "amountIn": "226332342",
+      "predicted": "224837737",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796649511",
+      "amountIn": "238677408",
+      "predicted": "276053136",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796649668",
+      "amountIn": "88442350",
+      "predicted": "227595480",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796649957",
+      "amountIn": "81552135",
+      "predicted": "213151995",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796650955",
+      "amountIn": "52932880",
+      "predicted": "93659872",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "ALJ2zhtHkbh51fZzdpt1mos52mocLQGN56wPJLNQFzKU",
+      "time": "1796651511",
+      "amountIn": "274289324",
+      "predicted": "324304186",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "BqC96gPDEA9rgMQFx16c5cFvD9qxeYNkJKhnpxT6Mztr",
+      "time": "1796651784",
+      "amountIn": "302686171",
+      "predicted": "298699020",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "AfGxaStbWYzBA5puvRKrm93bh59SUahAjGzTw8QhvhVy",
+      "time": "1796652473",
+      "amountIn": "359387137",
+      "predicted": "375813350",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "3Uy92q3e8xwaT5A7wcXKJ8yXekjcfYL36264YYm6uTxU",
+      "time": "1796653066",
+      "amountIn": "384603005",
+      "predicted": "465452988",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "Bn2jMiU3w4G79vsSwRVqiLhv6szRs6JQmFdkjVP4zvU2",
+      "time": "1796653304",
+      "amountIn": "322635906",
+      "predicted": "583918511",
+      "actual": null,
+      "diff": null
+    },
+    {
+      "market": "5jZnTWjoNc4Qgprm9WnWvicM9FpzerkcLjSRdhaGXrjD",
+      "time": "1796653536",
+      "amountIn": "188801954",
+      "predicted": "228114360",
+      "actual": null,
+      "diff": null
+    }
+  ]
+}

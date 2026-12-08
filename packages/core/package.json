@@ -1,0 +1,17 @@
+{
+  "name": "@skyback/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": { ".": "./src/index.ts", "./quote": "./src/quote.ts" },
+  "scripts": { "typecheck": "tsc -p .", "test": "vitest run" },
+  "dependencies": {
+    "@solana/web3.js": "1.98.4",
+    "@solana/spl-token": "0.4.14",
+    "@noble/hashes": "1.8.0",
+    "bs58": "6.0.0"
+  },
+  "devDependencies": { "typescript": "5.9.3", "vitest": "3.2.4", "@types/node": "22.19.1" }
+}
