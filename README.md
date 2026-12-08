@@ -9,7 +9,7 @@ trader.
 value. Not insurance. The refund is the shop's promise. Skyback is built on
 PREDICT's pm-AMM, which is PREDICT's work.
 
-**Links:** [live site](https://skyback.vercel.app) · [try the checkout](https://skyback.vercel.app/try) · demo video: <!-- video:pitch -->pending<!-- /video:pitch --> · technical video: <!-- video:tech -->pending<!-- /video:tech --> · [docs](https://skyback.vercel.app/docs) · [stats](https://skyback.vercel.app/stats) · [status](https://skyback.vercel.app/status)
+**Links:** [live site](https://skyback.vercel.app) · [try the checkout](https://skyback.vercel.app/try) · demo video: <!-- video:pitch -->[pitch](https://youtu.be/sqWzV8ha8gU)<!-- /video:pitch --> · technical video: <!-- video:tech -->[technical](https://youtu.be/3fkeUY_66Y8)<!-- /video:tech --> · [docs](https://skyback.vercel.app/docs) · [stats](https://skyback.vercel.app/stats) · [status](https://skyback.vercel.app/status)
 
 ## One payment, one cover, one receipt
 
