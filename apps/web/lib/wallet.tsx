@@ -110,10 +110,20 @@ function PayerProvider({ children, preferBurner }: { children: React.ReactNode; 
   const privy = usePrivyPayer();
   const usingWallet = wallet.connected && wallet.publicKey !== null;
   const privyAddress = !usingWallet && privy?.authenticated ? privy.address : null;
-  const kind: Payer["kind"] = usingWallet ? "wallet" : privyAddress ? "privy" : burner ? "burner" : "none";
+  // Privy restores a session a moment after load. Until it has (and, if signed
+  // in, until the embedded wallet is known), don't fall back to the test
+  // wallet, or a signed-in visitor would pay from the wrong wallet.
+  const [privyGaveUp, setPrivyGaveUp] = useState(false);
+  useEffect(() => {
+    if (!privy || privy.ready) return;
+    const t = setTimeout(() => setPrivyGaveUp(true), 8000);
+    return () => clearTimeout(t);
+  }, [privy]);
+  const privyPending = !usingWallet && privy !== null && !privyGaveUp && (!privy.ready || (privy.authenticated && !privy.address));
+  const kind: Payer["kind"] = usingWallet ? "wallet" : privyAddress ? "privy" : privyPending ? "none" : burner ? "burner" : "none";
   const publicKey = useMemo(
-    () => (usingWallet ? wallet.publicKey : privyAddress ? new PublicKey(privyAddress) : burner?.publicKey ?? null),
-    [usingWallet, wallet.publicKey, privyAddress, burner],
+    () => (usingWallet ? wallet.publicKey : privyAddress ? new PublicKey(privyAddress) : privyPending ? null : burner?.publicKey ?? null),
+    [usingWallet, wallet.publicKey, privyAddress, privyPending, burner],
   );
   const pkString = publicKey?.toBase58() ?? null;
 

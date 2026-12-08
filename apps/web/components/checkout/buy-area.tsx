@@ -23,11 +23,12 @@ export function FundingChip() {
   if (payer.kind === "wallet") {
     return <span className="net-chip"><span className="dot" />Devnet wallet connected</span>;
   }
+  if (payer.kind === "none") return <span className="net-chip"><span className="dot wait" />Loading your wallet...</span>;
   if (f.kind === "funding" || f.kind === "idle") return <span className="net-chip"><span className="dot wait" />Getting devnet test money...</span>;
   if (f.kind === "ready") {
     const funded = payer.balances?.usdc !== null && payer.balances?.usdc !== undefined && payer.balances.usdc > 0n;
     return funded
-      ? <span className="net-chip"><span className="dot" />Test wallet ready. Devnet test money.</span>
+      ? <span className="net-chip"><span className="dot" />{payer.kind === "privy" ? "Email wallet ready" : "Test wallet ready"}. Devnet test money.</span>
       : <span className="net-chip"><span className="dot wait" />Test money on its way...</span>;
   }
   return <span className="net-chip"><span className="dot wait" />Test money unavailable</span>;
