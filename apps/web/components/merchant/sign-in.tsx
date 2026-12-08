@@ -17,7 +17,7 @@ export function SignIn() {
     <section className="signin">
       <div>
         <span className="pill"><span className="pill-dot heat-bg" />Merchant workspace</span>
-        <h1 className="t-h2" style={{ marginTop: 16 }}>Run &ldquo;free if it hits&rdquo; without carrying the refund.</h1>
+        <h1 className="t-h2" style={{ marginTop: 16 }}>Run Say &ldquo;free if it hits.&rdquo; Cover each refund at the sale.ldquo;free if it hitsSay &ldquo;free if it hits.&rdquo; Cover each refund at the sale.rdquo; with each refund covered at the sale.</h1>
         <p className="t-body secondary" style={{ marginTop: 10 }}>Sign a short message with your wallet. No transaction is sent. The test wallet in this browser works on devnet.</p>
         <div className="card" style={{ padding: 24, marginTop: 24 }}>
           <div className="ruled-row" style={{ padding: "0 0 16px" }}>
