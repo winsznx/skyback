@@ -205,7 +205,7 @@ export default async function Landing() {
               Shops already sell weather promotions and insure them: <a className="link" href="https://www.tmhcc.com/en-us/news-and-articles/thought-leadership/how-retailers-can-use-prize-indemnity-insurance-for-weather-promotions-to-drive-sales" target="_blank" rel="noreferrer">Tokio Marine HCC</a> writes prize indemnity cover for them. Skyback does temperature only.
             </p>
             <p className="t-small muted center">
-              Program <span className="mono">{v ? shortAddr(v.programId) : "Unknown"}</span> · Cover is bought on <PredictMark size={13} />, PREDICT&rsquo;s pm-AMM, which is PREDICT&rsquo;s work. The campaign account creates its market and signs every swap, resolve and claim.
+              Program <span className="mono">{v ? shortAddr(v.programId) : "Unknown"}</span> · Cover is bought on PREDICT&rsquo;s pm-AMM <PredictMark size={15} />, which is PREDICT&rsquo;s work. The campaign account creates its market and signs every swap, resolve and claim.
             </p>
           </div>
           <section className="builton" aria-label="Built on">
@@ -214,7 +214,7 @@ export default async function Landing() {
               <p>The payment, the cover purchase and the receipt settle in one transaction, or none of them do.</p>
             </a>
             <a className="builton-cell" href="https://github.com/sparkfun-labs/pm-amm" target="_blank" rel="noreferrer">
-              <span className="builton-logo"><PredictMark size={17} /></span>
+              <span className="builton-logo"><PredictMark size={18} /><span className="builton-by">by PREDICT</span></span>
               <p>PREDICT&rsquo;s prediction market. Each campaign owns one market and buys only the cover it is missing.</p>
             </a>
             <a className="builton-cell" href="https://www.weather.gov" target="_blank" rel="noreferrer">

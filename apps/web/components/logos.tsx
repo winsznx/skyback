@@ -12,6 +12,7 @@ export function SolanaMark({ size = 18, title = "Solana" }: { size?: number; tit
 export function PredictMark({ size = 16 }: { size?: number }) {
   return (
     <span className="predict-mark" style={{ fontSize: size, gap: size * 0.4 }} role="img" aria-label="PREDICT pm/amm">
+      {/* Same proportions as the header on pm-amm-devnet.vercel.app: box 0.9em, "p" 0.55em mono, gap 0.4em. */}
       <span className="predict-mark-box" style={{ width: size * 0.9, height: size * 0.9, fontSize: size * 0.55 }} aria-hidden="true">p</span>
       <span aria-hidden="true">pm<span className="predict-mark-dim">/</span>amm</span>
     </span>

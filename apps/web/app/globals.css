@@ -544,3 +544,5 @@ table { border-collapse: collapse; width: 100%; }
 .signin { display: grid; grid-template-columns: minmax(0, 480px) minmax(0, 1fr); gap: 56px; padding: 48px 0; align-items: start; }
 .signin-steps { margin-top: 56px; }
 @media (max-width: 900px) { .signin { grid-template-columns: 1fr; gap: 32px; } .signin-steps { margin-top: 0; } }
+.builton-by { font-weight: 500; font-size: 13px; color: var(--ink-muted); letter-spacing: 0; }
+.predict-mark { vertical-align: middle; }
