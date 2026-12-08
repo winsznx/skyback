@@ -29,7 +29,7 @@ export default async function VerifyPage({ params }: { params: Promise<{ signatu
     ? [
         { label: "You pay", amount: d ? signedMoney(d.customer) : "Unknown" },
         { label: "Shop receives", amount: d ? signedMoney(d.shop) : "Unknown" },
-        { label: "Refund covered", amount: d ? `${signedMoney(d.cover)} cover${BigInt(d.cover) === 0n ? ", already covered" : ""}` : "Unknown" },
+        { label: "Refund covered", amount: d ? `${signedMoney(d.cover)} cover${BigInt(d.cover) === 0n && v.ok ? ", already covered" : ""}` : "Unknown" },
         { label: "Receipt written", amount: d ? String(d.receipts) : "Unknown" },
       ]
     : null;
