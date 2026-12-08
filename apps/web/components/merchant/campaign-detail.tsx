@@ -8,7 +8,7 @@ import type { CampaignDetail, CheckoutOffer, SaleRow } from "@/lib/types";
 import { useApi } from "@/lib/use-api";
 import { post } from "@/lib/api";
 import { useSignedAction, type ActionResult } from "@/lib/merchant";
-import { bpsPercent, celsius, currencyLabel, headline, money, parseMoney, shortAddr } from "@/lib/format";
+import { bpsPercent, celsius, currencyLabel, headline, money, parseMoney, shortAddr, thresholdText } from "@/lib/format";
 import { localString, utcString, windowPhrase, zoneAbbr } from "@/lib/time";
 import { CoverMeter } from "../cover-meter";
 import { StateTag, Tag } from "../tag";
@@ -270,7 +270,7 @@ export function CampaignDetailView({ id, tab }: { id: string; tab: Tab }) {
             <CoverMeter cover={c.cover} currency={ccy} />
             <h2 className="t-label secondary" style={{ marginTop: 28 }}>Terms</h2>
             <dl className="ruled" style={{ marginTop: 8 }}>
-              <div className="ruled-row"><dt>Rule</dt><dd>{t.comparator === "ANY_AT_OR_ABOVE" ? "At or above" : "At or below"} {celsius(t.thresholdMilliC)}</dd></div>
+              <div className="ruled-row"><dt>Rule</dt><dd>{t.comparator === "ANY_AT_OR_ABOVE" ? "At or above" : "At or below"} {thresholdText(t.thresholdMilliC)}</dd></div>
               <div className="ruled-row"><dt>Station</dt><dd className="mono">{t.stationId}</dd></div>
               <div className="ruled-row"><dt>Refund</dt><dd>{bpsPercent(t.refundBps)} of the sale</dd></div>
               <div className="ruled-row"><dt>Cost limit</dt><dd>{bpsPercent(t.maxCostBps)} per sale</dd></div>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { api } from "@/lib/api";
 import type { ReceiptPublic } from "@/lib/types";
-import { celsius, currencyLabel, explorerTx, headline, money } from "@/lib/format";
+import { celsius, currencyLabel, explorerTx, headline, money, thresholdText } from "@/lib/format";
 import { localString, utcString, windowPhrase, zoneAbbr } from "@/lib/time";
 import { PublicPage, Unavailable } from "@/components/chrome";
 import { RECEIPT_TONE } from "@/components/tag";
@@ -70,7 +70,7 @@ export default async function ReceiptPage({ params }: { params: Promise<{ token:
           <div className="ruled-row"><dt>Refund promise</dt><dd className="mono">{rc.kind === "standard" ? "None" : `${money(rc.refundPromise)} ${ccy}`}</dd></div>
           {BigInt(rc.refundPaid) > 0n ? <div className="ruled-row"><dt>Refund paid</dt><dd className="mono">{money(rc.refundPaid)} {ccy}</dd></div> : null}
           {BigInt(rc.ordinaryReturned) > 0n ? <div className="ruled-row"><dt>Returned by the shop</dt><dd className="mono">{money(rc.ordinaryReturned)} {ccy}</dd></div> : null}
-          <div className="ruled-row"><dt>Rule</dt><dd>Any reading {t.comparator === "ANY_AT_OR_ABOVE" ? "at or above" : "at or below"} {celsius(t.thresholdMilliC)}</dd></div>
+          <div className="ruled-row"><dt>Rule</dt><dd>Any reading {t.comparator === "ANY_AT_OR_ABOVE" ? "at or above" : "at or below"} {thresholdText(t.thresholdMilliC)}</dd></div>
           <div className="ruled-row"><dt>Station</dt><dd>{t.stationName} <span className="mono muted">{t.stationId}</span></dd></div>
           <div className="ruled-row"><dt>Window</dt><dd title={`${utcString(t.obsStart)} to ${utcString(t.obsEnd)}`}>{windowPhrase(t.obsStart, t.obsEnd, t.timezone)} {zoneAbbr(t.obsStart, t.timezone)}</dd></div>
           <div className="ruled-row"><dt>Paid at</dt><dd><TimeText unix={rc.createdAt} tz={t.timezone} /></dd></div>
@@ -88,7 +88,7 @@ export default async function ReceiptPage({ params }: { params: Promise<{ token:
             <dl className="ruled" style={{ marginTop: 16 }}>
               <div className="ruled-row"><dt>Readings accepted</dt><dd className="mono">{ev.readings}{ev.rejected ? <span className="muted"> ({ev.rejected} rejected)</span> : null}</dd></div>
               <div className="ruled-row"><dt>{t.comparator === "ANY_AT_OR_ABOVE" ? "Highest reading" : "Lowest reading"}</dt><dd className="mono">{ev.extremeMilliC ? celsius(ev.extremeMilliC) : "Unknown"}{ev.extremeAt ? <span className="muted"> at {localString(Math.floor(Date.parse(ev.extremeAt) / 1000), t.timezone)}</span> : null}</dd></div>
-              <div className="ruled-row"><dt>Result</dt><dd>{ev.evaluatedSide === "yes" ? `It ${t.comparator === "ANY_AT_OR_ABOVE" ? "hit" : "dropped to"} ${celsius(t.thresholdMilliC)}` : ev.evaluatedSide === "no" ? "Threshold not reached" : "Incomplete: no result"}</dd></div>
+              <div className="ruled-row"><dt>Result</dt><dd>{ev.evaluatedSide === "yes" ? `It ${t.comparator === "ANY_AT_OR_ABOVE" ? "hit" : "dropped to"} ${thresholdText(t.thresholdMilliC)}` : ev.evaluatedSide === "no" ? "Threshold not reached" : "Incomplete: no result"}</dd></div>
               {!ev.complete ? <div className="ruled-row"><dt>Why incomplete</dt><dd>{ev.reasons.join("; ")}</dd></div> : null}
               <div className="ruled-row"><dt>Evidence hash</dt><dd className="mono break">{ev.evidenceHash}</dd></div>
               <div className="ruled-row"><dt>Attested</dt><dd><TimeText unix={ev.attestedAt} tz={t.timezone} /></dd></div>

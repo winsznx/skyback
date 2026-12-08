@@ -40,14 +40,21 @@ export function celsius(milli: string | bigint): string {
   return `${neg ? "-" : ""}${v / 1000n}${f}°C`;
 }
 
+/** Threshold for display: "26°C (79°F)". Fahrenheit is rounded to a whole degree; terms and chain values stay in milli-°C. */
+export function thresholdText(milli: string | bigint): string {
+  const m = typeof milli === "bigint" ? milli : BigInt(milli);
+  const f = Math.round((Number(m) / 1000) * 9 / 5 + 32);
+  return `${celsius(m)} (${f}°F)`;
+}
+
 export function headline(comparator: "ANY_AT_OR_ABOVE" | "ANY_AT_OR_BELOW", thresholdMilliC: string): string {
-  const c = celsius(thresholdMilliC);
+  const c = thresholdText(thresholdMilliC);
   return comparator === "ANY_AT_OR_ABOVE" ? `Free if it hits ${c}.` : `Free if it drops to ${c}.`;
 }
 
 /** "hits 35°C" / "drops to 0°C" for sentences. */
 export function conditionPhrase(comparator: "ANY_AT_OR_ABOVE" | "ANY_AT_OR_BELOW", thresholdMilliC: string): string {
-  const c = celsius(thresholdMilliC);
+  const c = thresholdText(thresholdMilliC);
   return comparator === "ANY_AT_OR_ABOVE" ? `hits ${c}` : `drops to ${c}`;
 }
 

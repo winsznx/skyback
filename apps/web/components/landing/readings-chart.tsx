@@ -1,4 +1,4 @@
-import { celsius } from "@/lib/format";
+import { celsius, thresholdText } from "@/lib/format";
 import { utcString } from "@/lib/time";
 
 /** Screen 5: the station's accepted readings for a finished campaign, with the threshold line. */
@@ -20,9 +20,9 @@ export function ReadingsChart({ series, thresholdMilliC, stationId }: { series: 
   const peak = series.reduce((a, b) => (Number(b.milliC) > Number(a.milliC) ? b : a));
   return (
     <figure className="readings">
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${stationId} readings, peak ${celsius(peak.milliC)}, threshold ${celsius(thresholdMilliC)}`}>
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${stationId} readings, peak ${celsius(peak.milliC)}, threshold ${thresholdText(thresholdMilliC)}`}>
         <line x1={pad} x2={W - pad} y1={y(th)} y2={y(th)} className="readings-threshold" />
-        <text x={W - pad} y={y(th) - 8} textAnchor="end" className="readings-label heat-text">Threshold {celsius(thresholdMilliC)}</text>
+        <text x={W - pad} y={y(th) - 8} textAnchor="end" className="readings-label heat-text">Threshold {thresholdText(thresholdMilliC)}</text>
         <path d={d} className="readings-line" />
         {first ? <circle cx={x(first.t)} cy={y(Number(first.milliC))} r={7} className="readings-hit" /> : null}
         <text x={x(peak.t)} y={y(Number(peak.milliC)) - 14} textAnchor={x(peak.t) < 140 ? "start" : x(peak.t) > W - 140 ? "end" : "middle"} className="readings-label">Peak {celsius(peak.milliC)}</text>

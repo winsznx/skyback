@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { api } from "@/lib/api";
 import type { LandingView } from "@/lib/types";
-import { celsius, headline, money, shortAddr, signedMoney } from "@/lib/format";
+import { celsius, headline, money, shortAddr, signedMoney, thresholdText } from "@/lib/format";
 import { utcString, windowPhrase } from "@/lib/time";
 import { Footer, TopBar } from "@/components/chrome";
 import { StaticRails } from "@/components/proof-panel";
@@ -41,7 +41,7 @@ export default async function Landing() {
   const live = v?.live ?? null;
   const offer = live?.checkout ?? null;
   const t = live?.terms ?? null;
-  const threshold = t ? celsius(t.thresholdMilliC) : null;
+  const threshold = t ? thresholdText(t.thresholdMilliC) : null;
   const one = v?.costCurve.find((p) => p.sales === 1 && p.cost !== null) ?? null;
   const share = one ? pct(BigInt(one.cost!), BigInt(one.refunds)) : null;
   const ok = v?.checkoutProof ?? null;
@@ -57,7 +57,7 @@ export default async function Landing() {
         <section className="screen frame s-hero" aria-labelledby="s1">
           <div className="s-hero-copy">
             <span className="pill"><span className="pill-dot" />Weather promotions for shops</span>
-            <h1 id="s1" className="claim">Say &ldquo;free if it hits {threshold ?? "35°C"}.&rdquo; Mean it.</h1>
+            <h1 id="s1" className="claim">Say &ldquo;free if it hits {threshold ?? "35°C (95°F)"}.&rdquo; Mean it.</h1>
             <p className="t-lead secondary">Your customer pays and the refund is covered in the same tap. No cover, no sale. A prediction market inside a checkout people already understand.</p>
             <div className="cta-row">
               <Link className="btn btn-primary btn-lg" href="/try">Try the checkout</Link>

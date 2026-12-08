@@ -6,7 +6,7 @@ const site = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3100";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site),
-  title: { default: "Skyback: free if it hits 35°C", template: "%s · Skyback" },
+  title: { default: "Skyback: free if it hits 35°C (95°F)", template: "%s · Skyback" },
   description: "A shop promises a refund if the weather does something. Skyback buys the cover in the same payment, or the sale doesn't go through.",
   openGraph: { siteName: "Skyback", type: "website" },
   twitter: { card: "summary_large_image" },

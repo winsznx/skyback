@@ -7,7 +7,7 @@ import type { CampaignTermsView } from "@/lib/types";
 import { api, post } from "@/lib/api";
 import { useSignedAction } from "@/lib/merchant";
 import { usePayer } from "@/lib/wallet";
-import { celsius, money, parseMoney } from "@/lib/format";
+import { celsius, money, parseMoney, thresholdText } from "@/lib/format";
 import { localString, utcString, zoneAbbr } from "@/lib/time";
 import { unixToZoned, zonedToUnix } from "@/lib/zone";
 import { LineChart, type Pt } from "@/components/merchant/chart";
@@ -390,7 +390,7 @@ export default function NewCampaign() {
                 <>
                   <div className="card" style={{ padding: 24 }}>
                     <p className="t-lead">
-                      {draft.terms.merchantName} sells {draft.terms.itemLabel} for {money(paid)} mUSDC. If any accepted reading at {draft.terms.stationName} ({draft.terms.stationId}) between {localString(draft.terms.obsStart, draft.terms.timezone)} and {localString(draft.terms.obsEnd, draft.terms.timezone)} is {draft.terms.comparator === "ANY_AT_OR_ABOVE" ? "at or above" : "at or below"} {celsius(draft.terms.thresholdMilliC)}, the buyer gets {money(refund)} back. Sales close {localString(draft.terms.salesClose, draft.terms.timezone)}. If the weather is not confirmed by {localString(draft.terms.attestBy, draft.terms.timezone)}, refunds are paid anyway.
+                      {draft.terms.merchantName} sells {draft.terms.itemLabel} for {money(paid)} mUSDC. If any accepted reading at {draft.terms.stationName} ({draft.terms.stationId}) between {localString(draft.terms.obsStart, draft.terms.timezone)} and {localString(draft.terms.obsEnd, draft.terms.timezone)} is {draft.terms.comparator === "ANY_AT_OR_ABOVE" ? "at or above" : "at or below"} {thresholdText(draft.terms.thresholdMilliC)}, the buyer gets {money(refund)} back. Sales close {localString(draft.terms.salesClose, draft.terms.timezone)}. If the weather is not confirmed by {localString(draft.terms.attestBy, draft.terms.timezone)}, refunds are paid anyway.
                     </p>
                     <div className="ruled-row" style={{ marginTop: 16 }}><span className="k">Terms hash</span><span className="v mono break" style={{ maxWidth: 420 }}>{draft.termsHash}</span></div>
                     <CopyButton value={draft.termsHash} label="Copy terms hash" />
