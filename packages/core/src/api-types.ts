@@ -213,7 +213,10 @@ export interface StatsView {
   computedAt: number;
   checkouts: number;
   customerWallets: number;
+  /** Payers not on the internal list. */
   externalWallets: number;
+  /** Outside wallets not funded by Skyback's faucet. */
+  selfFundedWallets: number;
   swaps: number;
   volume: Amount;
   feesDao: Amount;

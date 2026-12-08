@@ -5,8 +5,10 @@ import { q, q1 } from "./db.js";
 
 /**
  * /stats numbers, from the program's accounts and indexed transactions only
- * (0.10). External wallets: payers not on the internal list whose SOL and
- * collateral were not funded by a builder wallet.
+ * (0.10). Outside wallets: payers not on the internal list (every wallet the
+ * builder controls or tested with). Visitors get devnet test money from
+ * Skyback's faucet, so the strictest count, self-funded wallets, also
+ * excludes any wallet the faucet funded.
  */
 export async function computeStats(): Promise<sb.StatsView> {
   const accounts = await scanConnection.getProgramAccounts(programId, { commitment: "confirmed" });
@@ -28,7 +30,8 @@ export async function computeStats(): Promise<sb.StatsView> {
   const payers = [...new Set(covered.map((r) => r.payer.toBase58()))];
   const internal = new Set(internalWallets);
   const fundedByBuilder = new Set((await q<{ wallet: string }>("select distinct wallet from faucet_grants")).map((r) => r.wallet));
-  const external = payers.filter((p) => !internal.has(p) && !fundedByBuilder.has(p));
+  const external = payers.filter((p) => !internal.has(p));
+  const selfFunded = external.filter((p) => !fundedByBuilder.has(p));
   const swaps = await q<{ amount: string; detail: { input: string | null; feeDao: string | null; feeCampaign: string | null } }>("select amount, detail from position_movements where cluster = 'devnet' and kind = 'swap'");
   let volume = 0n;
   let feesDao = 0n;
@@ -48,6 +51,7 @@ export async function computeStats(): Promise<sb.StatsView> {
     checkouts: covered.length,
     customerWallets: payers.length,
     externalWallets: external.length,
+    selfFundedWallets: selfFunded.length,
     swaps: swaps.length,
     volume: volume.toString(),
     feesDao: feesDao.toString(),
@@ -75,7 +79,8 @@ export function statsCsv(s: sb.StatsView): string {
   const rows: [string, string, string][] = [
     ["checkouts", String(s.checkouts), "Confirmed checkout transactions that created a receipt"],
     ["customer_wallets", String(s.customerWallets), "Distinct payers on those receipts"],
-    ["external_wallets", String(s.externalWallets), "Payers not on the internal list and not funded by a builder wallet"],
+    ["outside_wallets", String(s.externalWallets), "Payers not on the internal list (builder and test wallets)"],
+    ["self_funded_wallets", String(s.selfFundedWallets), "Outside wallets that were not funded by Skyback's test-money faucet"],
     ["swaps", String(s.swaps), "pm-AMM swaps made by campaign authorities"],
     ["volume_base_units", s.volume, "Sum of swap inputs, gross before fee"],
     ["fees_dao_base_units", s.feesDao, "DAO share of swap fees"],

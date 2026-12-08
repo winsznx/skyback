@@ -194,7 +194,7 @@ export default async function Landing() {
             <div className="counts">
               <div><span className="count mono">{stats?.checkouts ?? "--"}</span><span className="t-label secondary">Checkouts</span></div>
               <div><span className="count mono">{stats?.customerWallets ?? "--"}</span><span className="t-label secondary">Paying wallets</span></div>
-              <div><span className="count mono">{stats?.externalWallets ?? "--"}</span><span className="t-label secondary">Not the builder&rsquo;s</span></div>
+              <div><span className="count mono">{stats?.externalWallets ?? "--"}</span><span className="t-label secondary">Outside wallets</span></div>
               <div><span className="count mono">{stats?.refundsPaid ?? "--"}</span><span className="t-label secondary">Refunds paid</span></div>
             </div>
             <div className="cta-row center">

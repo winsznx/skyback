@@ -9,7 +9,8 @@ import { post } from "@/lib/api";
 const DEFS: { key: keyof StatsView; label: string; def: string; money?: boolean }[] = [
   { key: "checkouts", label: "Checkouts", def: "Confirmed checkout transactions that created a receipt. From receipt accounts." },
   { key: "customerWallets", label: "Customer wallets", def: "Distinct payers on those receipts." },
-  { key: "externalWallets", label: "External wallets", def: "Payers not funded by a wallet the builder controls and not on the internal list." },
+  { key: "externalWallets", label: "Outside wallets", def: "Paying wallets that are not the builder's or a test wallet (all listed below). Most visitors get devnet test money from Skyback's faucet." },
+  { key: "selfFundedWallets", label: "Self-funded outside wallets", def: "Outside wallets that brought their own devnet test money instead of using Skyback's faucet. The strictest count." },
   { key: "swaps", label: "Swaps", def: "pm-AMM swaps made by campaign authorities, from inner instructions." },
   { key: "volume", label: "Volume", def: "Sum of swap inputs, gross before fee, in mUSDC. No double counting.", money: true },
   { key: "feesDao", label: "Fees to PREDICT's DAO", def: "The DAO half of the 2% swap fee.", money: true },
