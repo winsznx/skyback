@@ -1,0 +1,31 @@
+import { chromium, devices } from "@playwright/test";
+const out = "/private/tmp/claude-501/s/591882885447/scratchpad";
+const b = await chromium.launch();
+for (const [tag, opts] of [["desk", { viewport: { width: 1440, height: 900 } }], ["phone", { ...devices["iPhone 13"] }]]) {
+  const ctx = await b.newContext(opts);
+  const p = await ctx.newPage();
+  const t0 = Date.now();
+  await p.goto("https://skyback.vercel.app/try", { waitUntil: "domcontentloaded" });
+  const pay = p.getByRole("button", { name: /^Pay 40\.00/ });
+  await pay.waitFor({ timeout: 90000 });
+  for (let i = 0; i < 90 && !(await pay.isEnabled()); i++) await p.waitForTimeout(1000);
+  const funded = Math.round((Date.now() - t0) / 1000);
+  const buttons = await p.getByRole("button").allTextContents();
+  const fundButton = buttons.some((t) => /test money|faucet/i.test(t));
+  await pay.click();
+  await p.getByText(/Paid\. Refund covered\./).first().waitFor({ timeout: 120000 });
+  const paidAt = Math.round((Date.now() - t0) / 1000);
+  const fail = p.getByRole("button", { name: "Show me it fail" });
+  await fail.click();
+  await p.getByText(/Nothing moved/).first().waitFor({ timeout: 120000 });
+  await p.screenshot({ path: `${out}/judge-${tag}.png`, fullPage: true });
+  const rec = p.getByRole("link", { name: "Open receipt" }).first();
+  const href = await rec.getAttribute("href");
+  await p.goto("https://skyback.vercel.app" + href, { waitUntil: "domcontentloaded" });
+  await p.waitForTimeout(3000);
+  await p.screenshot({ path: `${out}/judge-${tag}-receipt.png` });
+  const burner = await p.evaluate(() => localStorage.getItem("skyback-burner"));
+  console.log(tag, "funded", funded + "s", "paid", paidAt + "s", "fund-button-shown", fundButton, "receipt", href, "burner-len", burner?.length);
+  await ctx.close();
+}
+await b.close();

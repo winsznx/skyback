@@ -42,7 +42,8 @@ export default async function VerifyPage({ params }: { params: Promise<{ signatu
           {failed ? <Tag tone="danger" icon="cross">Failed: {v.error ?? "Unknown"}</Tag> : <Tag tone="success" icon="check">Confirmed</Tag>}
           <Tag>{v.kind === "checkout" ? "Covered checkout" : v.kind === "checkout_standard" ? "Ordinary checkout" : v.kind === "refund" ? "Refund" : "Skyback instruction"}</Tag>
         </div>
-        <h1 className="t-h2 mono break" style={{ fontSize: 22, lineHeight: "30px", letterSpacing: 0, marginTop: 16, fontWeight: 500 }}>{v.signature}</h1>
+        <h1 className="t-h2 mono" style={{ fontSize: 22, lineHeight: "30px", letterSpacing: 0, marginTop: 16, fontWeight: 500 }}>{shortAddr(v.signature, 12)}</h1>
+        <p className="mono t-small muted" style={{ marginTop: 6, overflowWrap: "anywhere" }}>{v.signature}</p>
         <p className="t-small secondary" style={{ marginTop: 6 }}>Slot {v.slot.toLocaleString("en-US")}{v.blockTime ? ` · ${utcString(v.blockTime)}` : ""}</p>
       </section>
 

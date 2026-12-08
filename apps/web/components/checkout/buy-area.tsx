@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import type { CampaignPublic, CheckoutOffer } from "@/lib/types";
 import { conditionPhrase, currencyLabel, explorerTx, money } from "@/lib/format";
 import { usePayer } from "@/lib/wallet";
@@ -54,6 +55,11 @@ export function BuyArea({ campaign, offer, onDone }: { campaign: CampaignPublic;
   const currency = currencyLabel(campaign.cluster);
   const cond = conditionPhrase(campaign.terms.comparator, campaign.terms.thresholdMilliC);
   const s = flow.state;
+  const router = useRouter();
+  // After a confirmed sale the server cache is cleared; re-read the page so the cover meter shows the new refund owed.
+  useEffect(() => {
+    if (s.step === "done") router.refresh();
+  }, [s.step, router]);
   const blocked = campaign.state === "paused" ? COPY.paused : campaign.state === "active" ? null : COPY.salesClosed;
   const insufficient = payer.balances?.usdc !== null && payer.balances?.usdc !== undefined && payer.balances.usdc < BigInt(offer.paid);
 

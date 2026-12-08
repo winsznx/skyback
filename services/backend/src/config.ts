@@ -41,6 +41,8 @@ const schema = z.object({
   TELEGRAM_BOT_TOKEN: z.string().optional(),
   SUPPORT_CONTACT: z.string().optional(),
   OPERATOR_TOKEN: z.string().min(16).optional(),
+  /** Comma-separated wallets used by the builder's own tests and recordings; counted as internal on /stats. */
+  INTERNAL_TEST_WALLETS: z.string().optional(),
 });
 
 export const env = schema.parse(process.env);
@@ -77,4 +79,8 @@ const INTERNAL_TEST_WALLETS = [
 ];
 
 /** Wallets the builder controls. Counted as internal on /stats. */
-export const internalWallets = [...Object.values(keys).map((k) => k.publicKey.toBase58()), ...INTERNAL_TEST_WALLETS];
+export const internalWallets = [
+  ...Object.values(keys).map((k) => k.publicKey.toBase58()),
+  ...INTERNAL_TEST_WALLETS,
+  ...(env.INTERNAL_TEST_WALLETS ?? "").split(",").map((w) => w.trim()).filter((w) => w.length > 0),
+];

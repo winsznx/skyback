@@ -75,7 +75,7 @@ export async function verifySignature(signature: string): Promise<sb.VerifyView>
     const account = keys.get(i)!.toBase58();
     const owner = b?.owner ?? a?.owner ?? null;
     const mint = b?.mint ?? a?.mint ?? "";
-    let label = mint === collateralMint.toBase58() ? "mUSDC" : "token";
+    let label = mint === collateralMint.toBase58() ? "mUSDC" : addrs && mint === addrs.yesMint.toBase58() ? "YES shares" : addrs && mint === addrs.noMint.toBase58() ? "NO shares" : "Other token";
     if (owner === payer && mint === collateralMint.toBase58()) {
       label = "Customer";
       customer = after - before;

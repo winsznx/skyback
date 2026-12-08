@@ -1,13 +1,15 @@
 # Skyback
 
-Skyback lets a shop say "free if it hits 35°C" and refuses the sale unless the
-refund is covered in the same payment.
+Skyback lets a shop say "free if it hits 26°C" and refuses the sale unless the
+refund is covered in the same payment. It puts a prediction market inside a
+checkout people already understand: the user is a shop and its customers, not a
+trader.
 
 **Devnet and fork only.** All demo payments use test mUSDC with no monetary
 value. Not insurance. The refund is the shop's promise. Skyback is built on
 PREDICT's pm-AMM, which is PREDICT's work.
 
-**Links:** [live site](https://skyback.vercel.app) · demo video: not yet published · technical video: not yet published · [docs](https://skyback.vercel.app/docs) · [stats](https://skyback.vercel.app/stats) · [status](https://skyback.vercel.app/status)
+**Links:** [live site](https://skyback.vercel.app) · [try the checkout](https://skyback.vercel.app/try) · demo video: <!-- video:pitch -->pending<!-- /video:pitch --> · technical video: <!-- video:tech -->pending<!-- /video:tech --> · [docs](https://skyback.vercel.app/docs) · [stats](https://skyback.vercel.app/stats) · [status](https://skyback.vercel.app/status)
 
 ## One payment, one cover, one receipt
 
@@ -53,6 +55,33 @@ Fork results come from a Surfpool fork of mainnet. No mainnet transaction was se
 | The quote engine equals the program's swap output on every compared state (see table) | Wallet compatibility for Phantom, Solflare or any wallet over Solana Pay; no wallet has been tested on a device |
 | PREDICT's deployed program bytes rebuild exactly from public source `d5b407b` | v0 transactions and address lookup tables (the checkout fits legacy at 1,064 bytes) |
 | Compute units and size as measured | Live NWS resolution on devnet (pending the first short-window campaign) |
+
+## What the shop pays, and why the price is not made up
+
+The market's opening price comes from the station's own history, not from a
+number someone types. For the demo station (Phoenix Sky Harbor, NCEI GHCN-Daily
+`USW00023183`) Skyback reads 15 years of daily highs and counts the days within
+7 calendar days of the window's date that met the rule. At 26°C in mid
+December that is roughly 1 day in 12, so the demo market opens at about 7%, and
+covering a 40.00 refund costs about 3 at checkout: costs like a small discount,
+sells like free. The landing page and the New campaign wizard show the live
+figure ("N of M days like this", the suggested seed price, cost per 100 sold),
+and the merchant gets a warning if they seed far from history. Stations without
+an NCEI mapping say so and ask the merchant to set the price.
+
+**Who takes the other side.** Today the shop or the builder funds the market,
+so the shop keeps the risk. The next step is one underwriting pool per weather
+station, where outside depositors earn the premiums across many shops. It does
+not exist yet.
+
+**How Skyback makes money.** A fee on each covered sale, shown in the cost
+preview. Not charged on devnet; no program change has been made for it.
+
+**Who it is for.** Shops already sell weather promotions and insure them:
+Tokio Marine HCC [writes prize indemnity cover](https://www.tmhcc.com/en-us/news-and-articles/thought-leadership/how-retailers-can-use-prize-indemnity-insurance-for-weather-promotions-to-drive-sales)
+for retailer weather promotions. First users: online shops and event sellers
+that can take USDC. Skyback does air temperature only today, so it does not
+cover snow or rain promotions.
 
 ## How it works
 
